@@ -1,0 +1,26 @@
+# Java / Spring Boot
+backend/target/
+backend/application-local.properties
+backend/mistral.properties
+
+# Environment / local secrets
+.env
+.env.*
+*.local.properties
+
+
+# Android / Gradle
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+
+/design/*
